@@ -1,0 +1,11 @@
+Query,Job ID,Title,Company,Level (dataset),Grade (0/1/2) A,Grade (0/1/2) B,Notes A,Notes B,Final grade
+Q1,3902869210,Junior Product Owner Intern,"Flogistix, LP",,1,0,"swe intern, stack unclear","product owner intern, wrong role",1
+Q1,3894547422,Python Developer,OPSPROs,,1,2,"python backend remote, level unclear","backend python, level ok",1
+Q1,3889278120,Front-Office Python Developer,Radley James,Associate,1,0,"mid-junior, 2-4 yrs",wants 2-4 yrs,1
+Q1,3904363505,Software Engineer - Agent Backend Infrastructure,Lacework,Entry level,1,2,"entry backend, python unclear","entry level backend, good fit",1
+Q1,3899532078,Back End Developer,ALOIS Solutions,Mid-Senior level,1,0,"hpc/gpu focus, 2+ yrs","2+ yrs, hpc work",1
+Q3,3901353257,DevOps Engineer,"CrossTech Consulting Group, Inc. ",Mid-Senior level,2,1,"devops ii, aws/k8s, 5+ yrs","5+ yrs, borderline",1
+Q3,3886460512,Software Development Engineer 4,Russell Tobin,Mid-Senior level,0,1,"c# sde, not devops","sde 4, senior, agency",0
+Q3,3891075521,DevOps Engineer,Insight Global,Mid-Senior level,1,2,"aws cdk typescript, no k8s","aws devops, 3-5 yrs",2
+Q3,3905861003,Cloud Engineer,Intellisoft Technologies,Mid-Senior level,2,1,"mid level, aws/terraform/k8s","asks 5+ yrs, borderline",1
+Q3,3887713606,Applications Dev & Test - Software Development Engineer 4 Software Development Engineer 4 #: 24-02390,HireTalent - Diversity Staffing & Recruiting Firm,Mid-Senior level,0,1,"senior sde, c# tooling","sde 4, senior, agency",0
